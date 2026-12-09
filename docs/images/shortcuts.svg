@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="300" rx="16" fill="#ffffff" stroke="#d9e2f1"/>
+  <text x="480" y="46" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1f36">Phím tắt khi xem video</text>
+  <g font-size="16" fill="#1a1f36">
+    <rect x="60" y="80" width="200" height="44" rx="10" fill="#e8f0fe"/><text x="160" y="108" text-anchor="middle" font-weight="700">Alt + V</text><text x="290" y="108">Bật/tắt phụ đề</text>
+    <rect x="60" y="136" width="200" height="44" rx="10" fill="#e8f0fe"/><text x="160" y="164" text-anchor="middle" font-weight="700">Alt + D</text><text x="290" y="164">Bật/tắt lồng tiếng</text>
+    <rect x="60" y="192" width="200" height="44" rx="10" fill="#e8f0fe"/><text x="160" y="220" text-anchor="middle" font-weight="700">Alt + S</text><text x="290" y="220">Mở trang cài đặt giọng</text>
+    <rect x="520" y="80" width="200" height="44" rx="10" fill="#e8f0fe"/><text x="620" y="108" text-anchor="middle" font-weight="700">Alt + B</text><text x="750" y="108">Chế độ song ngữ</text>
+    <rect x="520" y="136" width="200" height="44" rx="10" fill="#e8f0fe"/><text x="620" y="164" text-anchor="middle" font-weight="700">Alt + P</text><text x="750" y="164">Vị trí phụ đề</text>
+    <rect x="520" y="192" width="200" height="44" rx="10" fill="#e8f0fe"/><text x="620" y="220" text-anchor="middle" font-weight="700">Alt + = / -</text><text x="750" y="220">Tăng/giảm cỡ chữ</text>
+  </g>
+</svg>

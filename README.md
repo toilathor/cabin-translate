@@ -4,6 +4,8 @@
 
 > Dự án dùng cá nhân. Chưa có trên Chrome Web Store.
 
+![Cách YT Dub hoạt động](docs/images/flow.svg)
+
 ## Tính năng
 
 - **Phụ đề tiếng Việt cho YouTube**: dịch phụ đề gốc của video sang tiếng Việt, hiển thị song ngữ hoặc chỉ tiếng Việt.
@@ -14,11 +16,14 @@
   - Piper: giọng chạy offline bằng WebAssembly, không gửi dữ liệu ra ngoài khi đọc.
   - Giọng có sẵn của trình duyệt/máy.
 - **Phím tắt** khi xem video:
-  - `Alt+D`, `Alt+V`, `Alt+B`, `Alt+P`: bật/tắt các tùy chọn hiển thị.
+  - `Alt+V`: bật/tắt phụ đề. `Alt+D`: bật/tắt lồng tiếng.
+  - `Alt+B`: chuyển song ngữ / chỉ tiếng Việt. `Alt+P`: đổi vị trí phụ đề (trên/dưới).
+  - `Alt+=` và `Alt+-`: tăng/giảm cỡ chữ phụ đề.
   - `Alt+S`: mở trang cài đặt giọng đọc.
-  - `Alt+±`: chỉnh cỡ chữ phụ đề.
 - **Trang cài đặt** để chọn giọng, nhập key và nghe thử.
 - **Trên mọi trang web**: phụ đề và lồng tiếng hoạt động trên các trang có video, không chỉ YouTube.
+
+![Bảng phím tắt](docs/images/shortcuts.svg)
 
 ## Cài đặt (chạy từ mã nguồn)
 

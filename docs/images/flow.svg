@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="Helvetica, Arial, sans-serif">
+  <rect width="960" height="360" rx="16" fill="#f5f8ff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a73e8"/></marker>
+  </defs>
+  <text x="480" y="44" text-anchor="middle" font-size="22" font-weight="700" fill="#1a1f36">YT Dub: phụ đề và lồng tiếng tiếng Việt</text>
+  <g fill="#ffffff" stroke="#1a73e8" stroke-width="2">
+    <rect x="40" y="110" width="200" height="120" rx="14"/>
+    <rect x="380" y="110" width="200" height="120" rx="14"/>
+    <rect x="720" y="60" width="200" height="90" rx="14"/>
+    <rect x="720" y="190" width="200" height="90" rx="14"/>
+  </g>
+  <text x="140" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#1a1f36">Video trên trang web</text>
+  <text x="140" y="180" text-anchor="middle" font-size="14" fill="#5f6b7a">YouTube và các trang khác</text>
+  <text x="140" y="204" text-anchor="middle" font-size="14" fill="#5f6b7a">Phụ đề gốc</text>
+  <text x="480" y="150" text-anchor="middle" font-size="18" font-weight="700" fill="#1a1f36">Dịch và đọc</text>
+  <text x="480" y="180" text-anchor="middle" font-size="14" fill="#5f6b7a">Google Dịch · Azure · Google Cloud</text>
+  <text x="480" y="204" text-anchor="middle" font-size="14" fill="#5f6b7a">hoặc Piper chạy offline</text>
+  <text x="820" y="98" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Phụ đề tiếng Việt</text>
+  <text x="820" y="122" text-anchor="middle" font-size="13" fill="#5f6b7a">song ngữ hoặc chỉ tiếng Việt</text>
+  <text x="820" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#1a1f36">Lồng tiếng</text>
+  <text x="820" y="252" text-anchor="middle" font-size="13" fill="#5f6b7a">đọc to theo từng câu</text>
+  <g stroke="#1a73e8" stroke-width="3" fill="none" marker-end="url(#a)">
+    <line x1="250" y1="170" x2="370" y2="170"/>
+    <line x1="590" y1="150" x2="710" y2="110"/>
+    <line x1="590" y1="190" x2="710" y2="230"/>
+  </g>
+  <text x="480" y="330" text-anchor="middle" font-size="13" fill="#5f6b7a">Dữ liệu chỉ gửi tới dịch vụ bạn chọn. Không có analytics.</text>
+</svg>
