@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/images/logo.svg" alt="Logo YT Dub" width="420">
+</p>
+
 # YT Dub – Phụ đề và lồng tiếng tiếng Việt cho YouTube
 
 **YT Dub** là extension Chrome (Manifest V3) hiển thị **phụ đề tiếng Việt** và **đọc lồng tiếng tiếng Việt** cho video trên **YouTube** và nhiều trang web khác. Extension dùng để xem video nước ngoài có phụ đề gốc mà không cần chuyển sang công cụ khác.
