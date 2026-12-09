@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>YT Dub — Cài đặt</title>
+    <link rel="stylesheet" href="/src/options/style.css" />
+    <script type="module" src="/src/options/index.ts"></script>
+  </head>
+  <body>
+    <header class="bar" aria-hidden="true"><span class="bar-title">YT Dub</span></header>
+
+    <main>
+      <div class="hero">
+        <div class="app-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="30" height="30"><path fill="currentColor" d="M4 9.5a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0zm4-3a1 1 0 0 1 2 0v11a1 1 0 0 1-2 0zm4 2a1 1 0 0 1 2 0v7a1 1 0 0 1-2 0zm4-4a1 1 0 0 1 2 0v15a1 1 0 0 1-2 0zm4 6a1 1 0 0 1 2 0v3a1 1 0 0 1-2 0z"/></svg>
+        </div>
+        <h1 id="title">YT Dub</h1>
+        <p class="lede">Phụ đề và lồng tiếng tiếng Việt cho YouTube. Mọi thay đổi được lưu ngay.</p>
+      </div>
+
+      <section aria-labelledby="voice-h">
+        <h2 id="voice-h" class="section-label">Giọng lồng tiếng</h2>
+        <div class="group" role="radiogroup" aria-labelledby="voice-h">
+          <!-- Google Dịch -->
+          <div class="item" data-provider="gtranslate">
+            <label class="row">
+              <input type="radio" name="provider" value="gtranslate" />
+              <span class="tile" style="--tile: #34c759">G</span>
+              <span class="text"><span class="name">Google Dịch</span><span class="sub">Một giọng nữ · không cần cài đặt</span></span>
+              <span class="chip">Miễn phí</span>
+              <span class="check" aria-hidden="true"></span>
+            </label>
+            <div class="detail"><div class="detail-inner">
+              <p class="note">Dịch vụ không chính thức nên có thể bị Google chặn bất cứ lúc nào. Khi đó YT Dub tự chuyển sang giọng của máy.</p>
+              <div class="actions"><button class="btn" data-test>Nghe thử</button><span class="status" role="status"></span></div>
+            </div></div>
+          </div>
+
+          <!-- Azure -->
+          <div class="item" data-provider="azure">
+            <label class="row">
+              <input type="radio" name="provider" value="azure" />
+              <span class="tile" style="--tile: #0a84ff">A</span>
+              <span class="text"><span class="name">Microsoft Azure</span><span class="sub">HoaiMy (nữ), NamMinh (nam) · rất tự nhiên</span></span>
+              <span class="chip">Cần key</span>
+              <span class="check" aria-hidden="true"></span>
+            </label>
+            <div class="detail"><div class="detail-inner">
+              <div class="field">
+                <span class="field-label">Giọng</span>
+                <div class="segmented" role="radiogroup" aria-label="Giọng Azure">
+                  <span class="thumb" aria-hidden="true"></span>
+                  <label><input type="radio" name="azureVoice" value="vi-VN-HoaiMyNeural" /><span>HoaiMy · nữ</span></label>
+                  <label><input type="radio" name="azureVoice" value="vi-VN-NamMinhNeural" /><span>NamMinh · nam</span></label>
+                </div>
+              </div>
+              <label class="field"><span class="field-label">Key</span>
+                <span class="secret"><input type="password" data-key="azureKey" autocomplete="off" spellcheck="false" placeholder="Dán key của tài nguyên Speech" /><button type="button" class="reveal" aria-label="Hiện key">Hiện</button></span>
+              </label>
+              <label class="field"><span class="field-label">Vùng</span>
+                <select data-key="azureRegion">
+                  <option value="southeastasia">Đông Nam Á (Singapore)</option>
+                  <option value="eastasia">Đông Á (Hồng Kông)</option>
+                  <option value="japaneast">Nhật Bản (Đông)</option>
+                  <option value="koreacentral">Hàn Quốc</option>
+                  <option value="australiaeast">Úc (Đông)</option>
+                  <option value="centralindia">Ấn Độ</option>
+                  <option value="eastus">Mỹ (Đông)</option>
+                  <option value="westus2">Mỹ (Tây 2)</option>
+                  <option value="westeurope">Châu Âu (Tây)</option>
+                  <option value="northeurope">Châu Âu (Bắc)</option>
+                </select>
+              </label>
+              <div class="actions"><button class="btn" data-test>Nghe thử</button><span class="status" role="status"></span></div>
+              <details class="howto">
+                <summary>Cách lấy key miễn phí</summary>
+                <ol>
+                  <li>Đăng nhập <a href="https://portal.azure.com/#create/Microsoft.CognitiveServicesSpeechServices" target="_blank" rel="noopener">Azure Portal</a> và tạo tài nguyên <b>Speech</b>.</li>
+                  <li>Chọn gói giá <b>Free F0</b> (khoảng 500.000 ký tự mỗi tháng). Gói này tạm dừng khi hết lượt chứ không tính tiền.</li>
+                  <li>Mở mục <b>Keys and Endpoint</b>, chép <b>Key 1</b> và <b>Location/Region</b> vào đây.</li>
+                </ol>
+              </details>
+            </div></div>
+          </div>
+
+          <!-- Google Cloud -->
+          <div class="item" data-provider="gcloud">
+            <label class="row">
+              <input type="radio" name="provider" value="gcloud" />
+              <span class="tile" style="--tile: #ff9f0a">C</span>
+              <span class="text"><span class="name">Google Cloud</span><span class="sub">Nhiều giọng nam và nữ · rất tự nhiên</span></span>
+              <span class="chip">Cần key</span>
+              <span class="check" aria-hidden="true"></span>
+            </label>
+            <div class="detail"><div class="detail-inner">
+              <label class="field"><span class="field-label">Key</span>
+                <span class="secret"><input type="password" data-key="gcloudKey" autocomplete="off" spellcheck="false" placeholder="Dán API key" /><button type="button" class="reveal" aria-label="Hiện key">Hiện</button></span>
+              </label>
+              <label class="field"><span class="field-label">Giọng</span>
+                <select data-key="gcloudVoice" id="gcloud-voices"><option value="">Nhập key để tải danh sách giọng</option></select>
+              </label>
+              <div class="actions"><button class="btn" data-test>Nghe thử</button><span class="status" role="status"></span></div>
+              <details class="howto">
+                <summary>Cách lấy key miễn phí</summary>
+                <ol>
+                  <li>Tạo dự án trên <a href="https://console.cloud.google.com/" target="_blank" rel="noopener">Google Cloud Console</a> và bật thanh toán (cần thẻ để xác minh).</li>
+                  <li>Bật <a href="https://console.cloud.google.com/apis/library/texttospeech.googleapis.com" target="_blank" rel="noopener">Cloud Text-to-Speech API</a>.</li>
+                  <li>Vào <b>APIs &amp; Services → Credentials</b>, tạo <b>API key</b>, giới hạn key chỉ dùng cho Text-to-Speech.</li>
+                  <li>Nên đặt hạn mức (Quotas) hoặc cảnh báo ngân sách để không bị tính tiền khi dùng quá phần miễn phí.</li>
+                </ol>
+              </details>
+            </div></div>
+          </div>
+
+          <!-- Piper -->
+          <div class="item" data-provider="piper">
+            <label class="row">
+              <input type="radio" name="provider" value="piper" />
+              <span class="tile" style="--tile: #af52de">P</span>
+              <span class="text"><span class="name">Piper</span><span class="sub">Chạy ngay trên máy · không cần mạng</span></span>
+              <span class="chip">Offline</span>
+              <span class="check" aria-hidden="true"></span>
+            </label>
+            <div class="detail"><div class="detail-inner">
+              <p class="note">Lần đầu cần tải mô hình giọng về máy. Sau đó đọc được cả khi không có mạng.</p>
+              <div class="sublist" id="piper-voices"></div>
+              <div class="actions"><button class="btn" data-test>Nghe thử</button><span class="status" role="status"></span></div>
+            </div></div>
+          </div>
+
+          <!-- System -->
+          <div class="item" data-provider="system">
+            <label class="row">
+              <input type="radio" name="provider" value="system" />
+              <span class="tile" style="--tile: #8e8e93">M</span>
+              <span class="text"><span class="name">Giọng của máy</span><span class="sub">Giọng có sẵn trong trình duyệt và hệ điều hành</span></span>
+              <span class="check" aria-hidden="true"></span>
+            </label>
+            <div class="detail"><div class="detail-inner">
+              <label class="field"><span class="field-label">Giọng</span>
+                <select data-key="systemVoice" id="system-voices"><option value="">Mặc định</option></select>
+              </label>
+              <div class="actions"><button class="btn" data-test>Nghe thử</button><span class="status" role="status"></span></div>
+            </div></div>
+          </div>
+        </div>
+        <p class="footnote">Key chỉ lưu trên máy này và chỉ được gửi tới chính dịch vụ đó. Nếu một giọng bị lỗi khi đang xem, YT Dub tạm dùng Google Dịch và báo trên video.</p>
+      </section>
+
+      <section aria-labelledby="keys-h">
+        <h2 id="keys-h" class="section-label">Phím tắt trên YouTube</h2>
+        <dl class="group keys">
+          <div><dt>Bật/tắt lồng tiếng</dt><dd><kbd>Alt</kbd><kbd>D</kbd></dd></div>
+          <div><dt>Bật/tắt phụ đề</dt><dd><kbd>Alt</kbd><kbd>V</kbd></dd></div>
+          <div><dt>Song ngữ Anh – Việt</dt><dd><kbd>Alt</kbd><kbd>B</kbd></dd></div>
+          <div><dt>Phụ đề ở trên / dưới</dt><dd><kbd>Alt</kbd><kbd>P</kbd></dd></div>
+          <div><dt>Cỡ chữ to / nhỏ</dt><dd><kbd>Alt</kbd><kbd>=</kbd> <kbd>Alt</kbd><kbd>−</kbd></dd></div>
+          <div><dt>Mở trang này</dt><dd><kbd>Alt</kbd><kbd>S</kbd></dd></div>
+        </dl>
+      </section>
+    </main>
+  </body>
+</html>

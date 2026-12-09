@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light dark" />
+    <title>YT Dub</title>
+    <link rel="stylesheet" href="/src/popup/style.css" />
+    <script type="module" src="/src/popup/index.ts"></script>
+  </head>
+  <body class="popup">
+    <header class="p-head">
+      <div class="app-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M4 9.5a1 1 0 0 1 2 0v5a1 1 0 0 1-2 0zm4-3a1 1 0 0 1 2 0v11a1 1 0 0 1-2 0zm4 2a1 1 0 0 1 2 0v7a1 1 0 0 1-2 0zm4-4a1 1 0 0 1 2 0v15a1 1 0 0 1-2 0zm4 6a1 1 0 0 1 2 0v3a1 1 0 0 1-2 0z"/></svg>
+      </div>
+      <div>
+        <h1>YT Dub</h1>
+        <p class="sub" id="current">&nbsp;</p>
+      </div>
+    </header>
+
+    <div class="group">
+      <label class="row toggle"><span class="name">Lồng tiếng</span><input type="checkbox" class="switch" data-pref="dub" /></label>
+      <label class="row toggle"><span class="name">Phụ đề tiếng Việt</span><input type="checkbox" class="switch" data-pref="on" /></label>
+      <label class="row toggle"><span class="text"><span class="name">Song ngữ</span><span class="sub">Hiện thêm câu gốc dưới phụ đề</span></span><input type="checkbox" class="switch" data-pref="bilingual" /></label>
+    </div>
+
+    <div class="group">
+      <div class="row static">
+        <span class="name" id="pos-label">Vị trí phụ đề</span>
+        <div class="segmented compact" role="radiogroup" aria-labelledby="pos-label">
+          <span class="thumb" aria-hidden="true"></span>
+          <label><input type="radio" name="top" value="false" /><span>Dưới</span></label>
+          <label><input type="radio" name="top" value="true" /><span>Trên</span></label>
+        </div>
+      </div>
+      <div class="row static">
+        <span class="name" id="size-label">Cỡ chữ</span>
+        <div class="stepper" role="group" aria-labelledby="size-label">
+          <button type="button" data-step="-0.1" aria-label="Chữ nhỏ hơn">−</button>
+          <output id="size" aria-live="polite">1.0×</output>
+          <button type="button" data-step="0.1" aria-label="Chữ to hơn">+</button>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="section-label" id="voice-h">Giọng đọc</h2>
+    <div class="group" id="voices" role="radiogroup" aria-labelledby="voice-h"></div>
+
+    <button type="button" class="more" id="more">Cài đặt nâng cao<span aria-hidden="true">›</span></button>
+  </body>
+</html>

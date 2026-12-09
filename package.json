@@ -1,0 +1,19 @@
+{
+  "name": "yt-dub",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build && vite build -c vite.pages.config.ts && node scripts/copy-wasm.mjs",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@diffusionstudio/piper-wasm": "^1.0.0",
+    "@types/chrome": "^0.3.10",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "dependencies": {
+    "onnxruntime-web": "^1.31.1"
+  }
+}
